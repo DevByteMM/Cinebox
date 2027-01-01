@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "exe": {
+    "version": "0.1.0",
+    "notes": "الإصدار الأول — بيئة السيرفر المحلية",
+    "url": "https://github.com/OWNER/REPO/releases/latest"
+  },
+  "payload": {
+    "version": "0.1.0",
+    "manifest": "https://raw.githubusercontent.com/OWNER/REPO/main/publish/payload/manifest-0.1.0.json",
+    "signature": "https://raw.githubusercontent.com/OWNER/REPO/main/publish/payload/manifest-0.1.0.json.sig"
+  }
+}
