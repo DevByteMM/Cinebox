@@ -1,0 +1,14 @@
+{
+  "channel": "stable",
+  "exe": {
+    "version": "0.1.1",
+    "notes": "تحديث تجريبي للتحقق من فحص تحديثات البرنامج",
+    "url": "https://github.com/DevByteMM/Cinebox/releases/latest"
+  },
+  "payload": {
+    "version": "0.1.0",
+    "manifest": "https://cdn.jsdelivr.net/gh/DevByteMM/Cinebox@main/json/manifest-0.1.0.json",
+    "signature": "https://cdn.jsdelivr.net/gh/DevByteMM/Cinebox@main/json/manifest-0.1.0.json.sig"
+  },
+  "remote_base": "https://cdn.jsdelivr.net/gh/DevByteMM/Cinebox@main/json/"
+}
