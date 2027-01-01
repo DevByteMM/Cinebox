@@ -7,8 +7,8 @@
   },
   "payload": {
     "version": "0.1.0",
-    "manifest": "https://raw.githubusercontent.com/DevByteMM/Cinebox/main/manifest-0.1.0.json",
-    "signature": "https://raw.githubusercontent.com/DevByteMM/Cinebox/main/manifest-0.1.0.json.sig"
+    "manifest": "https://cdn.jsdelivr.net/gh/DevByteMM/Cinebox@main/json/manifest-0.1.0.json",
+    "signature": "https://cdn.jsdelivr.net/gh/DevByteMM/Cinebox@main/json/manifest-0.1.0.json.sig"
   },
-  "remote_base": "https://raw.githubusercontent.com/DevByteMM/Cinebox/main/"
+  "remote_base": "https://cdn.jsdelivr.net/gh/DevByteMM/Cinebox@main/json/"
 }
