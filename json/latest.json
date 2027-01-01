@@ -6,9 +6,9 @@
     "url": "https://github.com/DevByteMM/Cinebox/releases/latest"
   },
   "payload": {
-    "version": "0.1.0",
-    "manifest": "https://cdn.jsdelivr.net/gh/DevByteMM/Cinebox@main/json/manifest-0.1.0.json",
-    "signature": "https://cdn.jsdelivr.net/gh/DevByteMM/Cinebox@main/json/manifest-0.1.0.json.sig"
+    "version": "0.1.1",
+    "manifest": "https://cdn.jsdelivr.net/gh/DevByteMM/Cinebox@main/json/manifest-0.1.1.json",
+    "signature": "https://cdn.jsdelivr.net/gh/DevByteMM/Cinebox@main/json/manifest-0.1.1.json.sig"
   },
   "remote_base": "https://cdn.jsdelivr.net/gh/DevByteMM/Cinebox@main/json/"
 }
