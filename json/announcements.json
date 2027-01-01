@@ -4,7 +4,7 @@
     {
       "id": "sites-maintenance-1",
       "type": "warning",
-      "active": true,
+      "active": false,
       "text": "يوجد مشاكل في بعض المواقع ونعمل على صيانتها حالياً",
       "until": ""
     }
