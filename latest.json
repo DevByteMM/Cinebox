@@ -3,11 +3,12 @@
   "exe": {
     "version": "0.1.0",
     "notes": "الإصدار الأول — بيئة السيرفر المحلية",
-    "url": "https://github.com/OWNER/REPO/releases/latest"
+    "url": "https://github.com/DevByteMM/Cinebox/releases/latest"
   },
   "payload": {
     "version": "0.1.0",
-    "manifest": "https://raw.githubusercontent.com/OWNER/REPO/main/publish/payload/manifest-0.1.0.json",
-    "signature": "https://raw.githubusercontent.com/OWNER/REPO/main/publish/payload/manifest-0.1.0.json.sig"
-  }
+    "manifest": "https://github.com/DevByteMM/Cinebox/releases/download/v0.1.0/manifest-0.1.0.json",
+    "signature": "https://github.com/DevByteMM/Cinebox/releases/download/v0.1.0/manifest-0.1.0.json.sig"
+  },
+  "remote_base": "https://raw.githubusercontent.com/DevByteMM/Cinebox/main/"
 }
